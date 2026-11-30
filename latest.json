@@ -16,9 +16,9 @@
     "notes": "Updates itself from now on. Instagram fixes arrive without reinstalling. New: Send problem report."
   },
   "instagram": {
-    "version": 1,
-    "url": "https://raw.githubusercontent.com/JnySaver/updates/main/instagram/extract-v1.js",
-    "sha256": "55a7650c1d5bac0768060854deb32f253d647d636cce75fdf25617a85bdc64b2",
+    "version": 2,
+    "url": "https://raw.githubusercontent.com/JnySaver/updates/main/instagram/extract-v2.js",
+    "sha256": "1e18d42da9f21479901c8f11e1af949209e8d9c47dade936e90a42db415a2006",
     "minWindows": "1.5",
     "minAndroid": 6
   }
