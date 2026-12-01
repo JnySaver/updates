@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "windows": {
-    "version": "1.6.0",
-    "url": "https://github.com/JnySaver/updates/releases/download/windows-1.6.0/JnySaver-Setup-1.6.0.exe",
-    "sha256": "502f5dda403599e4221fd5d3458ff220f5a7231df7b0d56b35b8de7c7a1f4e7b",
-    "size": 549289,
-    "notes": "New: screen recorder. Record the whole screen or one window, with PC sound and microphone (also calls). Pointer on or off, a small recording bar with mic, pause and stop, stops by itself when the video ends. Screenshots of the window in front, with the address bar. Shortcuts: Ctrl+Alt+R record, P pause, M mic, S screenshot."
+    "version": "1.7.0",
+    "url": "https://github.com/JnySaver/updates/releases/download/windows-1.7.0/JnySaver-Setup-1.7.0.exe",
+    "sha256": "91c7fbe48dea9aeef2cef73424e1b598c0fb35cf4a4009ec4fee0958d81c8c99",
+    "size": 588322,
+    "notes": "New: Chrome/Edge extension (press Add to Chrome in the Record section). Whole-page screenshots with the address bar (Alt+Shift+S), recording a tab even in the background (Alt+Shift+V), right-click Download with JnySaver. Faster audio downloads."
   },
   "android": {
     "version": "2.3",
