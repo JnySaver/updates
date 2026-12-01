@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "windows": {
-    "version": "1.5.0",
-    "url": "https://github.com/JnySaver/updates/releases/download/windows-1.5.0/JnySaver-Setup-1.5.0.exe",
-    "sha256": "e900e0fcc0530bc1c0d50cfb5658a25de60ef0fa7dfcbc4e401c77f2ffcbbebd",
-    "size": 392152,
-    "notes": "Updates itself from now on. Instagram fixes arrive without reinstalling. New: Problem report in settings."
+    "version": "1.6.0",
+    "url": "https://github.com/JnySaver/updates/releases/download/windows-1.6.0/JnySaver-Setup-1.6.0.exe",
+    "sha256": "502f5dda403599e4221fd5d3458ff220f5a7231df7b0d56b35b8de7c7a1f4e7b",
+    "size": 549289,
+    "notes": "New: screen recorder. Record the whole screen or one window, with PC sound and microphone (also calls). Pointer on or off, a small recording bar with mic, pause and stop, stops by itself when the video ends. Screenshots of the window in front, with the address bar. Shortcuts: Ctrl+Alt+R record, P pause, M mic, S screenshot."
   },
   "android": {
     "version": "2.3",
