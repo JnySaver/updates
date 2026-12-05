@@ -8,12 +8,12 @@
     "notes": "New: Chrome/Edge extension (press Add to Chrome in the Record section). Whole-page screenshots with the address bar (Alt+Shift+S), recording a tab even in the background (Alt+Shift+V), right-click Download with JnySaver. Faster audio downloads."
   },
   "android": {
-    "version": "2.3",
-    "versionCode": 6,
-    "url": "https://github.com/JnySaver/updates/releases/download/android-2.3/JnySaver-2.3.apk",
-    "sha256": "20f4e973748efd8467e55cf7004543db74ee218420f93ac7ef6b2cbf0b8ca916",
-    "size": 60299026,
-    "notes": "Updates itself from now on. Instagram fixes arrive without reinstalling. New: Send problem report."
+    "version": "2.4",
+    "versionCode": 7,
+    "url": "https://github.com/JnySaver/updates/releases/download/android-2.4/JnySaver-2.4.apk",
+    "sha256": "a5f015aede2fb9a7a842cd368c8233c798a03661d5866bf1bbb59601f3ac42f5",
+    "size": 60887803,
+    "notes": "Security update: safer YouTube and Facebook downloads with up-to-date security certificates. Works on newer phones. On mobile data it asks before downloading an update and shows its size. Instagram saving is more reliable."
   },
   "instagram": {
     "version": 2,
@@ -21,5 +21,16 @@
     "sha256": "1e18d42da9f21479901c8f11e1af949209e8d9c47dade936e90a42db415a2006",
     "minWindows": "1.5",
     "minAndroid": 6
-  }
+  },
+  "androidBuilds": [
+    {
+      "version": "2.4",
+      "versionCode": 7,
+      "url": "https://github.com/JnySaver/updates/releases/download/android-2.4/JnySaver-2.4.apk",
+      "sha256": "a5f015aede2fb9a7a842cd368c8233c798a03661d5866bf1bbb59601f3ac42f5",
+      "size": 60887803,
+      "notes": "Security update: safer YouTube and Facebook downloads with up-to-date security certificates. Works on newer phones. On mobile data it asks before downloading an update and shows its size. Instagram saving is more reliable.",
+      "minSdk": 29
+    }
+  ]
 }
