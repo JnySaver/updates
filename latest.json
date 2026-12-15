@@ -8,12 +8,12 @@
     "notes": "Recorder fix: sound now stays in step with the picture after you pause and resume a recording. Also warns when a recorded window's picture goes black (covered or minimised)."
   },
   "android": {
-    "version": "2.4",
-    "versionCode": 7,
-    "url": "https://github.com/JnySaver/updates/releases/download/android-2.4/JnySaver-2.4.apk",
-    "sha256": "a5f015aede2fb9a7a842cd368c8233c798a03661d5866bf1bbb59601f3ac42f5",
-    "size": 60887803,
-    "notes": "Security update: safer YouTube and Facebook downloads with up-to-date security certificates. Works on newer phones. On mobile data it asks before downloading an update and shows its size. Instagram saving is more reliable."
+    "version": "2.4.1",
+    "versionCode": 8,
+    "url": "https://github.com/JnySaver/updates/releases/download/android-2.4.1/JnySaver-2.4.1.apk",
+    "sha256": "3fa9eba5610ad26ac3be9bd7e9a0cc0587183a960845a8cf344bec6b9fa27f0f",
+    "size": 60883619,
+    "notes": "More reliable download-engine updates: when GitHub limits update checks on your network, JnySaver now checks another way."
   },
   "instagram": {
     "version": 2,
@@ -24,12 +24,12 @@
   },
   "androidBuilds": [
     {
-      "version": "2.4",
-      "versionCode": 7,
-      "url": "https://github.com/JnySaver/updates/releases/download/android-2.4/JnySaver-2.4.apk",
-      "sha256": "a5f015aede2fb9a7a842cd368c8233c798a03661d5866bf1bbb59601f3ac42f5",
-      "size": 60887803,
-      "notes": "Security update: safer YouTube and Facebook downloads with up-to-date security certificates. Works on newer phones. On mobile data it asks before downloading an update and shows its size. Instagram saving is more reliable.",
+      "version": "2.4.1",
+      "versionCode": 8,
+      "url": "https://github.com/JnySaver/updates/releases/download/android-2.4.1/JnySaver-2.4.1.apk",
+      "sha256": "3fa9eba5610ad26ac3be9bd7e9a0cc0587183a960845a8cf344bec6b9fa27f0f",
+      "size": 60883619,
+      "notes": "More reliable download-engine updates: when GitHub limits update checks on your network, JnySaver now checks another way.",
       "minSdk": 29
     }
   ]
