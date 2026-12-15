@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "windows": {
-    "version": "1.7.0",
-    "url": "https://github.com/JnySaver/updates/releases/download/windows-1.7.0/JnySaver-Setup-1.7.0.exe",
-    "sha256": "91c7fbe48dea9aeef2cef73424e1b598c0fb35cf4a4009ec4fee0958d81c8c99",
-    "size": 588322,
-    "notes": "New: Chrome/Edge extension (press Add to Chrome in the Record section). Whole-page screenshots with the address bar (Alt+Shift+S), recording a tab even in the background (Alt+Shift+V), right-click Download with JnySaver. Faster audio downloads."
+    "version": "1.7.1",
+    "url": "https://github.com/JnySaver/updates/releases/download/windows-1.7.1/JnySaver-Setup-1.7.1.exe",
+    "sha256": "c053680debf24932cde5decfb74d09e2ddb9db80705cb5dc6b58182b240e784f",
+    "size": 589141,
+    "notes": "Recorder fix: sound now stays in step with the picture after you pause and resume a recording. Also warns when a recorded window's picture goes black (covered or minimised)."
   },
   "android": {
     "version": "2.4",
