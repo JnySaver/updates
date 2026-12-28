@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "windows": {
-    "version": "1.7.1",
-    "url": "https://github.com/JnySaver/updates/releases/download/windows-1.7.1/JnySaver-Setup-1.7.1.exe",
-    "sha256": "c053680debf24932cde5decfb74d09e2ddb9db80705cb5dc6b58182b240e784f",
-    "size": 589141,
-    "notes": "Recorder fix: sound now stays in step with the picture after you pause and resume a recording. Also warns when a recorded window's picture goes black (covered or minimised)."
+    "version": "1.7.2",
+    "url": "https://github.com/JnySaver/updates/releases/download/windows-1.7.2/JnySaver-Setup-1.7.2.exe",
+    "sha256": "7c6fe7416511c5f45acef9907aa2b83b662c33faaf1676beb791c2304ee61087",
+    "size": 619495,
+    "notes": "Saves from most video sites, not only Instagram, YouTube and Facebook. A channel or playlist link now lets you choose videos by their pictures. Opens the site's own login page when a video needs it, and says why when a video can't be saved."
   },
   "android": {
     "version": "2.4.1",
